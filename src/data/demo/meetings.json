@@ -1,0 +1,26 @@
+[
+  {
+    "id": "meeting-launch-sync-mon",
+    "title": "Launch Sync",
+    "occurredAt": "2026-03-09T17:00:00.000Z",
+    "participants": ["Olivia Chen", "Rafael Kim", "Maya Patel", "Noah Brooks", "Jordan Lee"],
+    "recurringKey": "launch-sync",
+    "transcript": "Summary: Monday launch sync covering launch readiness, pricing exception, and customer communications.\nDecision: Tentatively target Friday launch pending Legal and load testing.\nAction: Olivia Chen drafts async launch status update by 2026-03-10.\nAction: Rafael Kim publishes load test readout by 2026-03-12.\nBlocker: Pricing exception policy is undocumented outside this group.\nQuestion: Should support join the final readiness review?"
+  },
+  {
+    "id": "meeting-launch-sync-wed",
+    "title": "Launch Sync",
+    "occurredAt": "2026-03-11T17:00:00.000Z",
+    "participants": ["Olivia Chen", "Rafael Kim", "Maya Patel", "Noah Brooks", "Jordan Lee"],
+    "recurringKey": "launch-sync",
+    "transcript": "Summary: Wednesday launch sync repeated the same status update sweep.\nDecision: Tentatively keep Friday launch target.\nAction: Maya Patel drafts pricing exception memo by 2026-03-12.\nBlocker: Load testing evidence is still missing.\nBlocker: Legal exception language is still pending.\nQuestion: Are we learning anything new from this sync, or should updates move async?\nNote: Most of the meeting was status updates and FYIs."
+  },
+  {
+    "id": "meeting-rollout-review-thu",
+    "title": "Rollout Review",
+    "occurredAt": "2026-03-12T20:00:00.000Z",
+    "participants": ["Olivia Chen", "Rafael Kim", "Sana Iqbal", "Jordan Lee"],
+    "recurringKey": "rollout-review",
+    "transcript": "Summary: Engineering reviewed launch readiness and rollback operations.\nDecision: Keep a Tuesday backup date ready if Friday confidence stays below 0.65.\nAction: Sana Iqbal validates rollback checklist by 2026-03-13.\nBlocker: Support escalation owner is still unclear.\nQuestion: What is the fallback if Friday traffic exceeds rehearsal numbers?"
+  }
+]

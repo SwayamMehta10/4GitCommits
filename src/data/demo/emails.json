@@ -1,0 +1,18 @@
+[
+  {
+    "id": "email-pricing-legal",
+    "subject": "RE: Pricing exception for lighthouse customers",
+    "participants": ["Olivia Chen", "Maya Patel", "Noah Brooks", "Priya Raman"],
+    "occurredAt": "2026-03-10T15:30:00.000Z",
+    "tags": ["pricing", "legal", "launch"],
+    "body": "Context: The launch plan still depends on a pricing exception for the first three lighthouse accounts.\nDecision: Keep the pricing exception request open until Legal approves revised exception language.\nAction: Maya Patel drafts pricing exception memo by 2026-03-12.\nAction: Noah Brooks confirms gross margin impact by 2026-03-11.\nBlocker: Legal has not approved the exception language.\nQuestion: Can we still launch Friday without signed exception terms?\nNote: The exception process still lives in hallway conversations, not a shared document."
+  },
+  {
+    "id": "email-launch-readiness",
+    "subject": "Launch Friday readiness check",
+    "participants": ["Olivia Chen", "Rafael Kim", "Jordan Lee", "Sana Iqbal"],
+    "occurredAt": "2026-03-11T18:00:00.000Z",
+    "tags": ["launch", "ops"],
+    "body": "Context: We are still targeting a Friday release, but several dependencies remain unresolved.\nDecision: Tentatively keep launch Friday as the target if load testing and pricing approval both clear.\nAction: Jordan Lee posts customer support fallback plan by 2026-03-13.\nBlocker: Load testing evidence has not been attached to the launch checklist.\nQuestion: Who signs off on rollback messaging if traffic degrades?"
+  }
+]

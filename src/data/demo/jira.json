@@ -1,0 +1,32 @@
+[
+  {
+    "id": "jira-launch-1",
+    "key": "LAUNCH-184",
+    "title": "Attach load test evidence to launch checklist",
+    "owner": "Rafael Kim",
+    "dueDate": "2026-03-12",
+    "status": "in_progress",
+    "topicHints": ["load testing", "launch readiness"],
+    "description": "Need final screenshots and metrics from the rehearsal run before Friday launch can be approved."
+  },
+  {
+    "id": "jira-launch-2",
+    "key": "LAUNCH-191",
+    "title": "Confirm pricing exception copy with Legal",
+    "owner": "Maya Patel",
+    "dueDate": "2026-03-12",
+    "status": "blocked",
+    "topicHints": ["pricing exception", "legal sign-off"],
+    "description": "Pricing exception language is referenced in email and meetings, but there is no canonical document yet."
+  },
+  {
+    "id": "jira-launch-3",
+    "key": "LAUNCH-196",
+    "title": "Prepare support rollback macros",
+    "owner": "Jordan Lee",
+    "dueDate": "2026-03-13",
+    "status": "open",
+    "topicHints": ["launch readiness", "support coverage"],
+    "description": "Customer support needs fallback messaging if launch slips or traffic spikes."
+  }
+]

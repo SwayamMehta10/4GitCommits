@@ -1,0 +1,42 @@
+[
+  {
+    "id": "calendar-launch-sync-mon",
+    "title": "Launch Sync",
+    "startAt": "2026-03-09T17:00:00.000Z",
+    "endAt": "2026-03-09T17:30:00.000Z",
+    "attendees": ["Olivia Chen", "Rafael Kim", "Maya Patel", "Noah Brooks", "Jordan Lee"],
+    "recurringKey": "launch-sync",
+    "agenda": "Status updates on launch readiness, pricing exception, and customer comms.",
+    "notes": "Recurring twice weekly sync."
+  },
+  {
+    "id": "calendar-launch-sync-wed",
+    "title": "Launch Sync",
+    "startAt": "2026-03-11T17:00:00.000Z",
+    "endAt": "2026-03-11T17:30:00.000Z",
+    "attendees": ["Olivia Chen", "Rafael Kim", "Maya Patel", "Noah Brooks", "Jordan Lee"],
+    "recurringKey": "launch-sync",
+    "agenda": "Status updates, pricing exception check-in, launch readiness recap, FYIs.",
+    "notes": "Mostly duplicate of Monday sync."
+  },
+  {
+    "id": "calendar-launch-sync-fri",
+    "title": "Launch Sync",
+    "startAt": "2026-03-13T17:00:00.000Z",
+    "endAt": "2026-03-13T17:30:00.000Z",
+    "attendees": ["Olivia Chen", "Rafael Kim", "Maya Patel", "Noah Brooks", "Jordan Lee"],
+    "recurringKey": "launch-sync",
+    "agenda": "Status update sweep, launch readiness recap, pricing exception follow-up, FYIs.",
+    "notes": "Candidate to replace with async update."
+  },
+  {
+    "id": "calendar-rollout-review-thu",
+    "title": "Rollout Review",
+    "startAt": "2026-03-12T20:00:00.000Z",
+    "endAt": "2026-03-12T20:45:00.000Z",
+    "attendees": ["Olivia Chen", "Rafael Kim", "Sana Iqbal", "Jordan Lee"],
+    "recurringKey": "rollout-review",
+    "agenda": "Rollback, support coverage, traffic rehearsal, go/no-go prep.",
+    "notes": "Keep as a decision-making meeting."
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "doc-rollout-plan",
+    "title": "Launch rollout plan",
+    "owner": "Olivia Chen",
+    "updatedAt": "2026-03-11T12:00:00.000Z",
+    "status": "final",
+    "topicHints": ["launch readiness", "rollback plan"],
+    "excerpt": "Canonical launch checklist, release timing, rollback owner list, and customer communications schedule."
+  },
+  {
+    "id": "doc-support-handbook",
+    "title": "Support escalation handbook",
+    "owner": "Jordan Lee",
+    "updatedAt": "2026-03-10T18:30:00.000Z",
+    "status": "draft",
+    "topicHints": ["support coverage", "rollback plan"],
+    "excerpt": "Draft macros and escalation paths for launch-day incidents."
+  }
+]
